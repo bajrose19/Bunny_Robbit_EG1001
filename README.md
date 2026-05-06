@@ -2,7 +2,7 @@
 
 BunnyRobbit is an Arduino-based autonomous rover designed to move across a garden plot, lower a soil moisture sensor into the soil, take a reading, classify the moisture level, and display the result on a 16x2 LCD screen. The rover also uses an ultrasonic sensor to detect obstacles or walls and stop when the path is blocked.
 
-This project was created for the SLDP design project by Rose Bajracharya, Nathan Yin, Yuri Kim, and Zacaria Moustafa.
+This project was created for the SLDP design project at NYU.
 
 ## Features
 
